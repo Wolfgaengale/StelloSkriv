@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://3pxtsrinv33f"]
+
+[ext_resource type="Script" uid="uid://bi68em7iuv6ah" path="res://scenes/star_1.gd" id="1_u1wd0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_spl43"]
+size = Vector2(5.7573624, 5.7573624)
+
+[node name="Star1" type="Node2D" unique_id=1710406771]
+script = ExtResource("1_u1wd0")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1615676371]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=418921142]
+position = Vector2(-9.536743e-07, 0)
+rotation = 0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_spl43")
+debug_color = Color(1, 1, 1, 0.24705882)
+
+[node name="Polygon2D" type="Polygon2D" parent="Area2D" unique_id=1860302648]
+position = Vector2(-4, 1.9073486e-06)
+scale = Vector2(0.8, 0.6666667)
+polygon = PackedVector2Array(0, 0, 0, 0, 5, -6, 10, 0, 5, 6)

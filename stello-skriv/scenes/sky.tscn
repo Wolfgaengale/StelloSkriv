@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://n8k4nj0vmvkp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_spl43"]
+size = Vector2(218, 147.5)
+
+[node name="Sky" type="Node2D" unique_id=2015167537]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=371752530]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1793771711]
+shape = SubResource("RectangleShape2D_spl43")
+debug_color = Color(0.8474744, 0.84747446, 0.84747446, 1)
+
+[node name="Polygon2D" type="Polygon2D" parent="Area2D" unique_id=540498562]
+position = Vector2(-0.5, 0)
+scale = Vector2(1.0045872, 1)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-109, -74, 109, -74, 109, 74, -109, 74)
