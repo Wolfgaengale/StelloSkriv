@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://3pxtsrinv33f"]
 
-[ext_resource type="Script" uid="uid://bi68em7iuv6ah" path="res://scenes/star_1.gd" id="1_u1wd0"]
+[ext_resource type="Script" uid="uid://bi68em7iuv6ah" path="res://scripts/star.gd" id="1_mcqwg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_spl43"]
 size = Vector2(5.7573624, 5.7573624)
 
-[node name="Star1" type="Node2D" unique_id=1710406771]
-script = ExtResource("1_u1wd0")
+[node name="Star" type="Node2D" unique_id=1710406771]
+script = ExtResource("1_mcqwg")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1615676371]
 

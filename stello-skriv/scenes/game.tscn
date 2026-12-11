@@ -1,13 +1,8 @@
 [gd_scene format=3 uid="uid://dmh0i4hwgupwq"]
 
 [ext_resource type="PackedScene" uid="uid://n8k4nj0vmvkp" path="res://scenes/sky.tscn" id="1_uwrxv"]
-[ext_resource type="PackedScene" uid="uid://3pxtsrinv33f" path="res://scenes/star_1.tscn" id="1_yqjtg"]
 
 [node name="game" type="Node2D" unique_id=2103177496]
-
-[node name="Star1" parent="." unique_id=1710406771 instance=ExtResource("1_yqjtg")]
-z_as_relative = false
-position = Vector2(-35, -30)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2125848472]
 top_level = true

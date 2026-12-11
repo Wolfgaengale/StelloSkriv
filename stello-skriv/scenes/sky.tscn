@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://n8k4nj0vmvkp"]
 
+[ext_resource type="Script" uid="uid://dod7pc7nb0hp" path="res://scripts/Sky.gd" id="1_k1tqj"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_spl43"]
 size = Vector2(218, 147.5)
 
@@ -10,6 +12,7 @@ size = Vector2(218, 147.5)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1793771711]
 shape = SubResource("RectangleShape2D_spl43")
 debug_color = Color(0.8474744, 0.84747446, 0.84747446, 1)
+script = ExtResource("1_k1tqj")
 
 [node name="Polygon2D" type="Polygon2D" parent="Area2D" unique_id=540498562]
 position = Vector2(-0.5, 0)
